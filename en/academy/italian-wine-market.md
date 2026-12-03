@@ -15,7 +15,7 @@ Wine consumption is a key indicator of cultural preferences, economic trends and
 
 **According to the International Organisation of Vine and Wine (OIV), global wine consumption in 2025 came to 208 million hectolitres, down 2.7% on 2024.** That is the lowest level since 1957: compared with 2018, global consumption has fallen by roughly 14%.
 
-Production, by contrast, held up: 227 million hectolitres, up 0.6%. This is the imbalance that defines the current market — more wine is being made than drunk, and the pressure lands on bulk prices and margins.
+Production, by contrast, held up: 227 million hectolitres, up 0.6%. This is the imbalance that defines the current market — more wine is being made than drunk, and the pressure lands on bulk prices and margins. The latest stock and grape price data show [Italy's wine surplus in 2026](https://enovitae.com/en/news/italian-wine-surplus-grape-prices-2026.md).
 
 In 2025, **nine of the world's ten largest markets recorded falling consumption**. The United States remains the largest market at 31.9 million hectolitres, but lost 4.3%.
 

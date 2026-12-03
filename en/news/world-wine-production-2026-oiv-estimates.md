@@ -86,7 +86,7 @@ Behind both sits falling global wine consumption, which the OIV names as part of
 
 ## Why a smaller harvest won't make Italian wine scarce
 
-For everyday Italian wine, the problem this year was too much wine, not too little. According to the UIV's market observatory, stocks of wine and must in Italian cellars topped 53 million hectolitres in May 2026, up 7.3% on a year earlier and the highest since 2022. Bulk prices (wine sold by the tanker between wineries and bottlers) fell from January to May: -6% for DOP wines, -7% for IGP wines and -14.4% for basic table wine, down to 54 cents a litre. DOP and IGP are the EU's protected designations of origin and geographical indication.
+For everyday Italian wine, the problem this year was too much wine, not too little. According to the UIV's market observatory, stocks of wine and must in Italian cellars topped 53 million hectolitres in May 2026, up 7.3% on a year earlier and the highest since 2022. Bulk prices (wine sold by the tanker between wineries and bottlers) fell from January to May: -6% for DOP wines, -7% for IGP wines and -14.4% for basic table wine, down to 54 cents a litre. DOP and IGP are the EU's protected designations of origin and geographical indication. October's figures on [Italian wine stocks and grape prices](https://enovitae.com/en/news/italian-wine-surplus-grape-prices-2026.md) show the same trend.
 
 UIV president Lamberto Frescobaldi put it bluntly in July: even a 44-million-hectolitre harvest "is no longer sustainable" (our translation). In February he had said the sector could no longer afford harvests at the ten-year average of 47.5 million. Open reports UIV's view that the sustainable ceiling for today's market is 35 to 38 million hectolitres.
 

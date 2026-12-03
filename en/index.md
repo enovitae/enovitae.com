@@ -55,6 +55,7 @@ source: Enovitae.com
 
 ## News
 
+- [Italian wine surplus 2026: full cellars, falling grape prices and what it means for the bottle you buy](https://enovitae.com/en/news/italian-wine-surplus-grape-prices-2026.md) — Italian wine surplus 2026: 47.7 million hectolitres in Italy's cellars (+7.2%), grape and bulk prices are falling. Will wine get cheaper? *(2026-12-03)*
 - [Italy's sparkling wine market in 2026: Metodo Classico up 14% as wine slips](https://enovitae.com/en/news/italy-sparkling-wine-market-2026.md) — Italy sparkling wine market 2026: Metodo Classico sales up 14% in supermarkets as still wine falls. Federvini data, Prosecco context and US tariffs. *(2026-11-26)*
 - [World wine production 2026: the OIV estimates, country by country, and why Italy stays first with less wine](https://enovitae.com/en/news/world-wine-production-2026-oiv-estimates.md) — World wine production 2026: the OIV estimates 225 million hectolitres. Italy stays first at 41 million, France and Spain follow. Full ranking by country. *(2026-11-19)*
 - [California Wine Crisis 2025: Oversupply, Abandoned Vineyards and a Market on the Brink](https://enovitae.com/en/news/california-wine-crisis-2025-oversupply-collapse.md) — California's worst wine crisis in decades: abandoned vineyards, collapsing demand, younger consumers turning away, and a market flooded with unsold grapes. *(2025-11-13)*

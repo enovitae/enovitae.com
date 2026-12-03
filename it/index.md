@@ -66,6 +66,7 @@ source: Enovitae.com
 
 ## News
 
+- [Cantine piene e uve pagate meno: perché in Italia c'è troppo vino e cosa cambia per i prezzi](https://enovitae.com/it/notizie/giacenze-vino-prezzi-uve-2026.md) — Giacenze vino nelle cantine italiane: 47,7 milioni di ettolitri (+7,2%), uve e sfuso in calo. Quali vini restano e cosa cambia per chi compra. *(2026-12-03)*
 - [Vino in calo, Metodo Classico +14%: i numeri delle bollicine italiane nel 2026](https://enovitae.com/it/notizie/metodo-classico-vendite-2026-federvini.md) — Vendite Metodo Classico 2026: in GDO +14% in volume e +9,6% in valore mentre il vino cala. I dati Federvini, il confronto col Prosecco e i dazi USA. *(2026-11-26)*
 - [Produzione mondiale di vino 2026: le stime OIV e perché l'Italia resta prima con meno vino](https://enovitae.com/it/notizie/produzione-mondiale-vino-2026-stime-oiv.md) — Produzione mondiale vino 2026: 225 milioni di ettolitri per l'OIV, Italia prima a 41 (-8%). Classifica dei Paesi e cosa cambia per i prezzi. *(2026-11-19)*
 - [Crisi del vino in California 2025: sovrapproduzione, vigneti abbandonati e mercato vicino al collasso](https://enovitae.com/it/notizie/crisi-vino-california-2025-sovrapproduzione-collasso.md) — La California affronta la peggiore crisi del vino degli ultimi decenni: sovrapproduzione, consumo in calo, vigneti abbandonati e crollo della domanda. *(2025-11-13)*
