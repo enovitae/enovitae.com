@@ -37,6 +37,7 @@ source: Enovitae.com
 
 ## Guides
 
+- [Chianti Classico: abbinamenti per Annata, Riserva e Gran Selezione](https://enovitae.com/it/guide/chianti-classico-abbinamenti.md) — Chianti Classico abbinamenti: perché sta bene con ragù, carni e formaggi stagionati, e quando scegliere Annata, Riserva o Gran Selezione. *(2026-12-07)*
 - [Vini dealcolati: cosa sono, come vengono prodotti e perché il mercato sta esplodendo](https://enovitae.com/it/guide/vini-dealcolati-cosa-sono-come-si-producono.md) — Guida completa ai vini dealcolati: definizione, metodi di produzione, differenze con il vino tradizionale, novità legislative italiane e crescita del mercato NoLo. *(2026-06-12)*
 - [Come scegliere il vino perfetto per San Valentino senza spendere troppo](https://enovitae.com/it/guide/vino-san-valentino-budget.md) — I migliori vini economici per San Valentino senza rinunciare alla qualità: guida pratica alla bottiglia perfetta, con abbinamenti per ogni budget e gusto. *(2025-02-12)*
 - [I migliori vini italiani e francesi per Capodanno 2025](https://enovitae.com/it/guide/vini-capodanno-2025.md) — Festeggia il Capodanno con i migliori vini italiani e francesi, tra cui Chianti, Barolo, Brunello e Champagne. Scopri i nostri consigli per il 2025. *(2024-12-31)*

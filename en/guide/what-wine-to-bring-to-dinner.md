@@ -21,7 +21,7 @@ For example, if the appetizer includes a selection of cured meats and cheeses, o
 
 If the menu offers a fish-based first course, a white wine like Californian Chardonnay or Tuscan Vermentino could be the ideal choice to enhance the delicate flavors of the fish and the freshness of the dishes.
 
-For a meat-based main course, especially if roasted or grilled, a structured red wine like Australian Cabernet Sauvignon or Spanish Tempranillo could be the perfect accompaniment to enhance the succulent flavors of the meat.
+For a meat-based main course, especially if roasted or grilled, a structured red wine like Australian Cabernet Sauvignon or Spanish Tempranillo could be the perfect accompaniment to enhance the succulent flavors of the meat. If you would rather stay in Italy, a Tuscan red such as Chianti Classico works well: our guide to [pairing Chianti Classico with food](https://enovitae.com/en/guide/chianti-classico-food-pairing.md) covers the types and the dishes.
 
 Finally, for dessert, consider sweet wines such as Moscato d'Asti or French Sauternes to conclude the dinner on a delightful note.
 

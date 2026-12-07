@@ -41,6 +41,8 @@ Oltre alle differenze nella produzione e nelle caratteristiche organolettiche, u
 
 ### Abbinamenti per il Chianti Classico
 
+Per gli abbinamenti divisi tra Annata, Riserva e Gran Selezione c'è la nostra [guida agli abbinamenti del Chianti Classico](https://enovitae.com/it/guide/chianti-classico-abbinamenti.md).
+
 Bistecca alla Fiorentina: Il Chianti Classico è famoso per essere il compagno ideale della famosa bistecca alla fiorentina. La combinazione dei tannini morbidi e delle note fruttate del vino si armonizza perfettamente con la succulenta carne alla griglia, creando un connubio gustativo indimenticabile.
 
 Pappardelle al Cinghiale: Un altro abbinamento classico è con i pappardelle al cinghiale, un piatto tipico della cucina toscana. Il sapore robusto e selvatico del cinghiale richiede un vino altrettanto strutturato, e il Chianti Classico risponde a questa esigenza con il suo profilo aromatico complesso e i tannini setosi.

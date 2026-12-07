@@ -41,6 +41,8 @@ Beyond differences in production and organoleptic characteristics, a fundamental
 
 ### Pairings for Chianti Classico
 
+For pairings split by Annata, Riserva and Gran Selezione, see our guide on [what to eat with Chianti Classico](https://enovitae.com/en/guide/chianti-classico-food-pairing.md).
+
 Florentine Steak: Chianti Classico is famous for being the ideal companion to the renowned Florentine steak. The combination of soft tannins and fruity notes of the wine harmonizes perfectly with the succulent grilled meat, creating an unforgettable taste connection.
 
 Pappardelle with Wild Boar: Another classic pairing is with pappardelle with wild boar, a typical dish of Tuscan cuisine. The robust and wild flavor of the boar requires an equally structured wine, and Chianti Classico meets this need with its complex aromatic profile and silky tannins.

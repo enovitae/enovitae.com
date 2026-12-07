@@ -69,7 +69,7 @@ Il Consorzio Vino Chianti Classico distingue tre tipologie:
 - **Riserva**: 24 mesi, di cui 3 in bottiglia, 12,5% vol.
 - **Gran Selezione**: nata nel 2014, almeno 90% Sangiovese con al massimo il 10% di altri vitigni autoctoni a bacca rossa, 30 mesi di cui 3 in bottiglia, 13% vol. Le uve devono essere esclusivamente di proprietà dell'azienda.
 
-Dal 2006 il Chianti Classico si può fare solo con uve a bacca rossa.
+Dal 2006 il Chianti Classico si può fare solo con uve a bacca rossa. Cosa cambia tra le tre tipologie quando si va a tavola è spiegato nella guida agli [abbinamenti del Chianti Classico](https://enovitae.com/it/guide/chianti-classico-abbinamenti.md).
 
 Il **Chianti** DOCG copre un territorio molto più ampio, in sei province, con otto sottozone: Colli Aretini, Colli Fiorentini, Colli Senesi, Colline Pisane, Montalbano, Montespertoli, Rufina e, dalla vendemmia 2026, Terre di Vinci. Secondo il Consorzio Vino Chianti il Sangiovese va dal 60% al 100%, con le uve bianche limitate al 10% e i due Cabernet al 15% (10% nei Colli Senesi). Il Chianti base esce dal 1° marzo dell'anno dopo la vendemmia, tranne quello delle sottozone Rufina e Colli Fiorentini: lì il passaggio in legno è obbligatorio e l'uscita slitta a settembre. Il Superiore richiede rese più basse (massimo 95 quintali per ettaro), almeno 12% vol e un anno di maturazione; la Riserva almeno 24 mesi in cantina.
 

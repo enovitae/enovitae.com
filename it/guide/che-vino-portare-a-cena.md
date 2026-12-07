@@ -21,7 +21,7 @@ Per esempio, se l'aperitivo prevede una selezione di salumi e formaggi, opta per
 
 Se il menu propone un primo piatto a base di pesce, un vino bianco come un Chardonnay californiano o un Vermentino toscano potrebbe essere la scelta ideale per esaltare i sapori delicati del pesce e la freschezza dei piatti.
 
-Per un secondo di carne, specie se arrosto o grigliato, un vino rosso strutturato come un Cabernet Sauvignon dell'Australia o un Tempranillo spagnolo potrebbe essere l'accompagnamento perfetto per esaltare i sapori succulenti della carne.
+Per un secondo di carne, specie se arrosto o grigliato, un vino rosso strutturato come un Cabernet Sauvignon dell'Australia o un Tempranillo spagnolo potrebbe essere l'accompagnamento perfetto per esaltare i sapori succulenti della carne. Se preferisci restare in Italia, un rosso toscano come il Chianti Classico è una scelta sicura: trovi tipologie e piatti nella guida su [Chianti Classico e i suoi abbinamenti](https://enovitae.com/it/guide/chianti-classico-abbinamenti.md).
 
 Infine, per il dolce, considera vini dolci come un Moscato d'Asti o un Sauternes francese per concludere la cena in modo delizioso.
 

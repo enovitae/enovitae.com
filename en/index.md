@@ -27,6 +27,7 @@ source: Enovitae.com
 
 ## Guides
 
+- [Chianti Classico food pairing: what to eat with Annata, Riserva and Gran Selezione](https://enovitae.com/en/guide/chianti-classico-food-pairing.md) — Chianti Classico food pairing: why it suits meat sauces, roasts and aged cheese, and when to pick Annata, Riserva or Gran Selezione. *(2026-12-07)*
 - [Dealcoholized Wines Explained: What They Are, How They're Made, and Why the Market Is Booming](https://enovitae.com/en/guide/dealcoholized-wines-explained.md) — A complete guide to dealcoholized wines: what they are, how they are produced, their differences from traditional wine, new regulations, and why the NoLo market is growing rapidly. *(2026-06-12)*
 - [How to Buy the Perfect Wine for Valentine's Day Without Overspending](https://enovitae.com/en/guide/valentines-day-wine-budget.md) — Find the best budget-friendly wines for Valentine's Day without sacrificing quality. Our guide helps you choose the perfect bottle for a romantic night. *(2025-02-12)*
 - [Top Italian and French sparkling wines for New Year's Eve 2025](https://enovitae.com/en/guide/new-years-eve-sparkling-wines-2025.md) — Celebrate New Year's Eve with the best sparkling and famous Italian wines like Chianti, Barolo, and Brunello. Perfect for your 2025 party. *(2024-12-31)*
