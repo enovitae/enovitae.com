@@ -45,6 +45,7 @@ source: Enovitae.com
 
 ## Comparisons
 
+- [Traditional method vs Charmat method: how sparkling wine gets its bubbles](https://enovitae.com/en/comparison/traditional-method-vs-charmat.md) — Traditional method vs Charmat method: where the second fermentation happens, how long it takes, how it tastes and which Italian sparkling wines use each. *(2026-12-09)*
 - [Franciacorta vs Champagne: is Franciacorta really the Italian Champagne?](https://enovitae.com/en/comparison/franciacorta-vs-champagne.md) — Franciacorta vs Champagne: same traditional method, different rules on grapes, time on the lees, Satèn and dosage. Both rulebooks side by side. *(2026-11-24)*
 - [Barbaresco vs Barolo: what really separates Piedmont's two great Nebbiolo wines](https://enovitae.com/en/comparison/barbaresco-vs-barolo.md) — Barbaresco vs Barolo: same Nebbiolo grape, different rules on area, ageing and alcohol. The two DOCG rulebooks compared side by side, with the numbers. *(2026-11-11)*
 - [Rosso di Montalcino vs Brunello: is Rosso just a younger Brunello?](https://enovitae.com/en/comparison/rosso-di-montalcino-vs-brunello.md) — Rosso di Montalcino vs Brunello: same Sangiovese, same town, different rules on yields, oak and release date. The two rulebooks compared side by side. *(2026-11-09)*

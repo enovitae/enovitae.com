@@ -50,7 +50,7 @@ Article 1 of the Franciacorta rulebook reserves the name for wine made "exclusiv
 
 The Comité Champagne's summary lists the same principle among the core appellation rules: _deuxième fermentation en bouteille_, second fermentation in the bottle.
 
-This is what sets both apart from Prosecco, which is made by a different method; see our comparison of [Champagne vs Prosecco](https://enovitae.com/en/comparison/champagne-vs-prosecco.md).
+This is what sets both apart from Prosecco, which is made by a different method; see our comparison of [Champagne vs Prosecco](https://enovitae.com/en/comparison/champagne-vs-prosecco.md) and our step-by-step guide to [how the traditional method differs from the tank method](https://enovitae.com/en/comparison/traditional-method-vs-charmat.md).
 
 One curious detail: a Franciacorta label cannot say any of this. Article 7.4 bans the words "metodo classico", "metodo tradizionale" (traditional method), "refermentation in the bottle" and even "vino spumante" (sparkling wine). The rulebook explains that the single word Franciacorta stands for the wine, the place and the method together.
 

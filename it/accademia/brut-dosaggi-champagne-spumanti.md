@@ -15,7 +15,7 @@ Il termine "brut" è ampiamente utilizzato nel mondo dello champagne e degli spu
 
 ### Zucchero nello spumante
 
-Il _dosaggio_, noto anche come "**liqueur d'expédition**", rappresenta una miscela di zucchero e vino base che viene aggiunta al vino durante la fase finale della produzione di champagne e spumanti. Questo processo è cruciale perché influenza il livello di dolcezza della bevanda finale. Il dosaggio permette di bilanciare l'acidità naturale del vino e contribuisce a definire la categoria di dolcezza, il cui termine più comune è "brut".
+Il _dosaggio_, noto anche come "**liqueur d'expédition**", rappresenta una miscela di zucchero e vino base che viene aggiunta al vino durante la fase finale della produzione di champagne e spumanti. Questo processo è cruciale perché influenza il livello di dolcezza della bevanda finale. Il dosaggio permette di bilanciare l'acidità naturale del vino e contribuisce a definire la categoria di dolcezza, il cui termine più comune è "brut". Nel metodo classico è l'ultimo intervento sul vino dopo la sboccatura: per sapere tutto il resto, leggi [come nascono le bollicine: metodo classico o Charmat](https://enovitae.com/it/comparazioni/metodo-classico-vs-charmat.md).
 
 ## I diversi livelli di dolcezza
 

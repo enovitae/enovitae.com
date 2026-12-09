@@ -9,7 +9,7 @@ cover_image: https://enovitae.com/_astro/20261126-metodo-classico-vendite-2026.L
 source: Enovitae.com
 ---
 
-Italy's supermarkets sold less wine in the first nine months of 2026, but in a sparkling wine market worth €750 million and 109 million litres there in 2025, one category moved the other way. Italian Metodo Classico, sparkling wine that gets its bubbles from a second fermentation in the bottle, as Champagne does, grew 14% in volume and 9.6% in value. The figures come from the Osservatorio Federvini, run with Nomisma and TradeLab, released on 26 November 2026 and reported by ANSA, WineNews and Beverfood.
+Italy's supermarkets sold less wine in the first nine months of 2026, but in a sparkling wine market worth €750 million and 109 million litres there in 2025, one category moved the other way. Italian Metodo Classico, sparkling wine that gets its bubbles from a second fermentation in the bottle, as Champagne does, grew 14% in volume and 9.6% in value. Here is [what metodo classico means](https://enovitae.com/en/comparison/traditional-method-vs-charmat.md) and how it differs from the tank method. The figures come from the Osservatorio Federvini, run with Nomisma and TradeLab, released on 26 November 2026 and reported by ANSA, WineNews and Beverfood.
 
 The wider picture is weaker. Wine sold through GDO, the Italian term for supermarkets, hypermarkets and discount chains, reached €2.1 billion, down 1.5% in value and almost 3% in volume on the same period of 2025, as reported. Still and semi-sparkling (frizzante) wines fell; sparkling wines grew.
 

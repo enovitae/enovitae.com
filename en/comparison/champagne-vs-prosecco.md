@@ -24,7 +24,7 @@ Champagne is made using the traditional method, known as _méthode champenoise_ 
 
 The entire process takes months of hands-on handling per bottle. The person overseeing every assembly and blending decision is the [Chef de Cave](https://enovitae.com/en/academy/chef-de-cave-champagne.md), the master of the cellar whose choices define a house's style across every release.
 
-Prosecco uses the Charmat method instead. The second fermentation happens in large pressurized stainless steel tanks rather than individual bottles. The tanks are faster to manage and dramatically cheaper to operate. A typical Charmat cycle runs 30 to 90 days from secondary fermentation to bottling. That efficiency isn't a compromise on Prosecco's intended style — a fresh, fruit-forward sparkling wine meant to be consumed young — but it does explain a large part of the price gap.
+Prosecco uses the Charmat method instead. The second fermentation happens in large pressurized stainless steel tanks rather than individual bottles. The tanks are faster to manage and dramatically cheaper to operate. A typical Charmat cycle runs 30 to 90 days from secondary fermentation to bottling. That efficiency isn't a compromise on Prosecco's intended style — a fresh, fruit-forward sparkling wine meant to be consumed young — but it does explain a large part of the price gap. Each stage of both processes is set out in our guide to the [traditional method vs Charmat method](https://enovitae.com/en/comparison/traditional-method-vs-charmat.md).
 
 ## Terroir and Grape Selection: What Makes Champagne's Land So Different?
 
