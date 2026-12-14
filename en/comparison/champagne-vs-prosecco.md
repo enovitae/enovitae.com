@@ -46,7 +46,7 @@ Prosecco has no legal minimum aging requirement for the standard DOC category. I
 
 Champagne houses such as Moët & Chandon, Veuve Clicquot, and Pol Roger have built brand equity over centuries. That history adds a real premium to prices — the luxury perception of Champagne as the drink of celebration and ceremony is a pricing lever. Consumers buying a bottle of Dom Pérignon are partly paying for the wine and partly paying for what the bottle signals.
 
-Prosecco has its own prestige tier, particularly Conegliano Valdobbiadene Prosecco Superiore DOCG, where single-vineyard "Rive" bottlings can command €20-40 per bottle. But the category's mainstream identity as an accessible, everyday sparkling wine keeps most prices anchored well below Champagne.
+Prosecco has its own prestige tier, particularly Conegliano Valdobbiadene Prosecco Superiore DOCG, where single-vineyard "Rive" bottlings can command €20-40 per bottle. But the category's mainstream identity as an accessible, everyday sparkling wine keeps most prices anchored well below Champagne. How the DOC, the two DOCGs, the Rive and Cartizze differ is explained in our guide to [Prosecco DOC vs DOCG](https://enovitae.com/en/comparison/prosecco-doc-vs-docg.md).
 
 ## Champagne vs Prosecco at a Glance
 

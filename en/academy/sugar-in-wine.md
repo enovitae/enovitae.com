@@ -40,6 +40,8 @@ The EU classifies wines by residual sugar using legally defined thresholds. Cham
 | -------- | -------------- | ----------------------------------------------------- |
 | Bone dry |  120 g/L      | Trockenbeerenauslese, Icewine                         |
 
+For the Prosecco scale in grams per litre, see our guide to [Prosecco DOC vs DOCG](https://enovitae.com/en/comparison/prosecco-doc-vs-docg.md).
+
 One thing that confuses many wine drinkers: residual sugar alone doesn't determine whether a wine tastes sweet. Acidity counteracts sweetness perception significantly. A Sauternes at 100 g/L with high acidity from botrytis-affected grapes can taste less cloying than a lower-residual German Spätlese with flat acidity. The [same logic applies to tannins](https://enovitae.com/en/academy/wine-tannins.md) in red wines: structural elements interact with sugar to define the overall sensory impression.
 
 ## The Role of Sugar in Fortified Wines

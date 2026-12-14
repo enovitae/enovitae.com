@@ -41,7 +41,7 @@ Lo stile "**Brut**" è il più diffuso, con una leggera dolcezza bilanciata da u
 
 ### Extra Dry (Extra Sec) significato
 
-Nonostante il nome, l'"**Extra Dry**" è più dolce del "Brut" (12-17 g/L), presentando una dolcezza leggermente più evidente al palato.
+Nonostante il nome, l'"**Extra Dry**" è più dolce del "Brut" (12-17 g/L), presentando una dolcezza leggermente più evidente al palato. Per il Prosecco la scala completa, in grammi per litro, è nella guida ai [dosaggi del Prosecco DOC e DOCG](https://enovitae.com/it/comparazioni/prosecco-doc-vs-docg.md).
 **Abbinamenti**: Si abbina bene con paté, piatti a base di verdure e frutti di mare leggermente speziati.
 
 ### Sec significato

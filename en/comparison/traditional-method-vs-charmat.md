@@ -64,7 +64,7 @@ Take Champagne, the model for the method, and compare it with the rules for Fran
 
 The Consorzio Tutela Prosecco DOC describes how Prosecco is made in six stages, from pressing to bottling. The first two concern the base wine: pressing, then fermentation with selected yeasts at about 18°C for 15-20 days. The base wine is then filtered to remove yeast residues and kept stable until the sparkling stage.
 
-The second fermentation takes place in the autoclave. For Prosecco DOC spumante (fully sparkling) and frizzante (lightly sparkling) it lasts at least 30 days; for Prosecco DOC Rosé at least 60. The consorzio explains that controlling the temperature lets the winemaker manage the fermentation and keep part of the residual sugar.
+The second fermentation takes place in the autoclave. For Prosecco DOC spumante (fully sparkling) and frizzante (lightly sparkling) it lasts at least 30 days; for Prosecco DOC Rosé at least 60. The consorzio explains that controlling the temperature lets the winemaker manage the fermentation and keep part of the residual sugar. How the areas and rules of [Prosecco DOC and Prosecco Superiore DOCG](https://enovitae.com/en/comparison/prosecco-doc-vs-docg.md) differ is covered in a separate comparison.
 
 The Italian Wikipedia entry on the Martinotti method fills in the rest: sugar and already-active yeast are added in the tank; when fermentation ends, the sparkling wine is moved to a second tank through filtration at constant pressure, chilled to make tartrates settle, dosed and finally bottled. The wine goes into the bottle already sparkling and already clear, so there is no riddling and no disgorgement.
 

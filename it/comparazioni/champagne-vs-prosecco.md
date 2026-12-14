@@ -21,7 +21,7 @@ Il prosecco viene prodotto con il metodo _Charmat_, in cui la seconda fermentazi
 
 Un altro fattore che influisce sul prezzo dello champagne è il terroir e la selezione delle uve. Lo champagne proviene dalla regione della Champagne, in Francia, che ha un clima freddo e un terreno calcareo. Queste condizioni particolari rendono le uve Chardonnay, Pinot Noir e Pinot Meunier coltivate nella regione particolarmente pregiate e adatte alla produzione di champagne.
 
-D'altro canto, il prosecco viene prodotto principalmente in diverse regioni dell'Italia settentrionale, come il Veneto e il Friuli-Venezia Giulia. Sebbene ci siano zone di produzione selezionate per il prosecco, le uve utilizzate, come il Glera, tendono ad essere meno pregiate e quindi meno costose rispetto alle uve utilizzate nello champagne.
+D'altro canto, il prosecco viene prodotto principalmente in diverse regioni dell'Italia settentrionale, come il Veneto e il Friuli-Venezia Giulia. Sebbene ci siano zone di produzione selezionate per il prosecco, le uve utilizzate, come il Glera, tendono ad essere meno pregiate e quindi meno costose rispetto alle uve utilizzate nello champagne. Zone, rese e menzioni delle tre denominazioni del Prosecco sono spiegate nell'articolo sulla [differenza tra Prosecco DOC e DOCG](https://enovitae.com/it/comparazioni/prosecco-doc-vs-docg.md).
 
 3. Invecchiamento e riserva
 
