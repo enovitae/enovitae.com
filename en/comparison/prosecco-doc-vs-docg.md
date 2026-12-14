@@ -115,12 +115,12 @@ Whatever you choose, the Prosecco DOC consortium recommends serving it cold, at 
 
 ## Sources
 
-- _Consorzio Tutela Prosecco DOC (FAQ)_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/), accessed 14 December 2026
-- _Tipologie_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/prosecco/scoprire/tipologie/), accessed 14 December 2026
-- _Storia_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/prosecco/scoprire/storia/), accessed 14 December 2026
-- _Produzione_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/prosecco/scoprire/produzione/), accessed 14 December 2026
-- _Il vino_ - [_Consorzio di Tutela Conegliano Valdobbiadene Prosecco_](https://www.prosecco.it/it/conegliano-valdobbiadene-prosecco-superiore-docg/), accessed 14 December 2026
-- _Le tipologie_ - [_Consorzio di Tutela Conegliano Valdobbiadene Prosecco_](https://www.prosecco.it/it/conegliano-valdobbiadene-prosecco-superiore-docg/tipologie/), accessed 14 December 2026
-- _Patrimonio Unesco_ - [_Consorzio di Tutela Conegliano Valdobbiadene Prosecco_](https://www.prosecco.it/it/territorio/unesco/), accessed 14 December 2026
-- _Asolo Prosecco DOCG_ - [_Consorzio Vini Asolo Montello_](https://www.asolomontello.it/asolo-prosecco-docg/), accessed 14 December 2026
-- _Disciplinare di produzione della DOCG "Asolo Prosecco" o "Asolo" (last amended by DM 09.09.2024)_ - [_Italian Ministry of Agriculture (text published by Consorzio Vini Asolo Montello)_](https://www.asolomontello.it/wp-content/uploads/2025/11/Disciplinare-Asolo-Prosecco.pdf), accessed 14 December 2026
+- _Consorzio Tutela Prosecco DOC (FAQ)_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/)
+- _Tipologie_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/prosecco/scoprire/tipologie/)
+- _Storia_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/prosecco/scoprire/storia/)
+- _Produzione_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/prosecco/scoprire/produzione/)
+- _Il vino_ - [_Consorzio di Tutela Conegliano Valdobbiadene Prosecco_](https://www.prosecco.it/it/conegliano-valdobbiadene-prosecco-superiore-docg/)
+- _Le tipologie_ - [_Consorzio di Tutela Conegliano Valdobbiadene Prosecco_](https://www.prosecco.it/it/conegliano-valdobbiadene-prosecco-superiore-docg/tipologie/)
+- _Patrimonio Unesco_ - [_Consorzio di Tutela Conegliano Valdobbiadene Prosecco_](https://www.prosecco.it/it/territorio/unesco/)
+- _Asolo Prosecco DOCG_ - [_Consorzio Vini Asolo Montello_](https://www.asolomontello.it/asolo-prosecco-docg/)
+- _Disciplinare di produzione della DOCG "Asolo Prosecco" o "Asolo" (last amended by DM 09.09.2024)_ - [_Italian Ministry of Agriculture (text published by Consorzio Vini Asolo Montello)_](https://www.asolomontello.it/wp-content/uploads/2025/11/Disciplinare-Asolo-Prosecco.pdf)

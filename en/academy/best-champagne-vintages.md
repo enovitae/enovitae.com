@@ -142,8 +142,8 @@ Any final verdict on 2026 will have to wait. With at least 36 months in the cell
 - _Champagner Jahrgänge: Bewertung 1815 bis heute_ - [_Karl Schnürch, Champagner.com_](https://champagner.com/it/annali), updated 16 November 2026
 - _Champagne Vintage Guide by Essi Avellan_ - [_Nick Baker, The Finest Bubble (ratings by Essi Avellan MW)_](https://thefinestbubble.com/news-and-reviews/champagne-vintage-guide/), 28 February 2024
 - _Champagne Vintage Chart & Ratings_ - [_Andrew Jefford, Wine Scholar Guild_](https://www.winescholarguild.com/champagne-vintage-chart), updated 7 January 2026
-- _Classifica migliori annate Champagne (2026)_ - [_Jean Marco Palmieri, Italy's Finest Wines_](https://www.italysfinestwines.it/migliori-annate-champagne/), accessed 16 November 2026
-- _Champagne Millésimé_ - [_Comité Champagne_](https://www.champagne.fr/fr/deguster-le-champagne/types-de-Champagne/champagne-millesime), accessed 16 November 2026
-- _Labeling_ - [_Union des Maisons de Champagne_](https://maisons-champagne.com/en/appellation/stages-in-winemaking/ready-for-shipment/article/labeling), accessed 16 November 2026
+- _Classifica migliori annate Champagne (2026)_ - [_Jean Marco Palmieri, Italy's Finest Wines_](https://www.italysfinestwines.it/migliori-annate-champagne/)
+- _Champagne Millésimé_ - [_Comité Champagne_](https://www.champagne.fr/fr/deguster-le-champagne/types-de-Champagne/champagne-millesime)
+- _Labeling_ - [_Union des Maisons de Champagne_](https://maisons-champagne.com/en/appellation/stages-in-winemaking/ready-for-shipment/article/labeling)
 - _Per lo Champagne vendemmia molto promettente, tra le annate top del secolo_ - [_L'Adige_](https://www.ladige.it/progetti/per-lo-champagne-vendemmia-molto-promettente-tra-le-annate-top-del-secolo-rx7qoisa), 9 September 2026
 - _Champagne region sets 2025 harvest yield at 9,000 kilograms per hectare amid market uncertainty_ - [_Vinetur_](https://www.vinetur.com/en/2025072590016/champagne-region-sets-2025-harvest-yield-at-9000-kilograms-per-hectare-amid-market-uncertainty.html), 25 July 2025

@@ -109,9 +109,9 @@ To see where Rosso and Brunello sit among the region's other denominations, read
 
 ## Sources
 
-- _Disciplinare Rosso di Montalcino DOC (Decree of 27 October 2015, amended up to 2019)_ - [_Consorzio del Vino Brunello di Montalcino_](https://www.consorziobrunellodimontalcino.it/files/Disciplinari/disciplinare-rdm-20.pdf), accessed 9 November 2026
-- _Vini_ - [_Consorzio del Vino Brunello di Montalcino_](https://www.consorziobrunellodimontalcino.it/it/583/vini), accessed 9 November 2026
-- _Benvenuto Brunello 2026_ - [_Consorzio del Vino Brunello di Montalcino_](https://www.consorziobrunellodimontalcino.it/it/2169/benvenuto-brunello-2026), accessed 9 November 2026
-- _Benvenuto Brunello: programme_ - [_Consorzio del Vino Brunello di Montalcino_](https://www.benvenutobrunello.com/), accessed 9 November 2026
+- _Disciplinare Rosso di Montalcino DOC (Decree of 27 October 2015, amended up to 2019)_ - [_Consorzio del Vino Brunello di Montalcino_](https://www.consorziobrunellodimontalcino.it/files/Disciplinari/disciplinare-rdm-20.pdf)
+- _Vini_ - [_Consorzio del Vino Brunello di Montalcino_](https://www.consorziobrunellodimontalcino.it/it/583/vini)
+- _Benvenuto Brunello 2026_ - [_Consorzio del Vino Brunello di Montalcino_](https://www.consorziobrunellodimontalcino.it/it/2169/benvenuto-brunello-2026)
+- _Benvenuto Brunello: programme_ - [_Consorzio del Vino Brunello di Montalcino_](https://www.benvenutobrunello.com/)
 - _How Rosso di Montalcino is emerging from Brunello's shadow_ - [_Cristina Mercuri, Club Oenologique (in partnership with the Consorzio)_](https://cluboenologique.com/story/how-rosso-di-montalcino-emerging-brunello-shadow-wine/), 22 July 2025
 - _Rosso di Montalcino: 13 attractive alternatives to Brunello_ - [_Claire Nesbitt, JamesSuckling.com_](https://www.jamessuckling.com/wine-tasting-reports/rosso-di-montalcino-attractive-alternative-brunello), 23 March 2021

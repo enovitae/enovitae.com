@@ -95,10 +95,10 @@ The full differences between the two denominations are in our comparison of [Chi
 ## Sources
 
 - _Disciplinare di produzione della DOCG Chianti Classico (consolidato con modifiche DM 22 giugno 2023)_ - [_Italian Ministry of Agriculture, Food Sovereignty and Forests_](https://www.chianticlassico.com/wp-content/uploads/2024/01/DOCG_Chianti_Classico_disciplinare_consolidato_con_modifiche_DM_22_giugno_2023.pdf), 22 June 2023
-- _Tipologie - Chianti Classico_ - [_Consorzio Vino Chianti Classico_](https://www.chianticlassico.com/vino/tipologie/), accessed 7 December 2026
-- _Chianti classico DOCG_ - [_Quattrocalici_](https://www.quattrocalici.it/tipologie-vino/chianti-classico-docg/), accessed 7 December 2026
-- _Chianti classico riserva DOCG_ - [_Quattrocalici_](https://www.quattrocalici.it/tipologie-vino/chianti-classico-riserva-docg/), accessed 7 December 2026
-- _Chianti Classico Gran Selezione DOCG_ - [_Quattrocalici_](https://www.quattrocalici.it/tipologie-vino/chianti-classico-gran-selezione-docg/), accessed 7 December 2026
-- _Chianti_ - [_Quattrocalici_](https://www.quattrocalici.it/zone-vinicole/chianti/), accessed 7 December 2026
-- _Chianti: La Degustazione_ - [_Quattrocalici_](https://www.quattrocalici.it/schede-degustazione/chianti/), accessed 7 December 2026
+- _Tipologie - Chianti Classico_ - [_Consorzio Vino Chianti Classico_](https://www.chianticlassico.com/vino/tipologie/)
+- _Chianti classico DOCG_ - [_Quattrocalici_](https://www.quattrocalici.it/tipologie-vino/chianti-classico-docg/)
+- _Chianti classico riserva DOCG_ - [_Quattrocalici_](https://www.quattrocalici.it/tipologie-vino/chianti-classico-riserva-docg/)
+- _Chianti Classico Gran Selezione DOCG_ - [_Quattrocalici_](https://www.quattrocalici.it/tipologie-vino/chianti-classico-gran-selezione-docg/)
+- _Chianti_ - [_Quattrocalici_](https://www.quattrocalici.it/zone-vinicole/chianti/)
+- _Chianti: La Degustazione_ - [_Quattrocalici_](https://www.quattrocalici.it/schede-degustazione/chianti/)
 - _Chianti e Chianti Classico: tutte le differenze tra i due vini toscani_ - [_Giulia Maria Ciampolini, Cookist_](https://www.cookist.it/chianti-e-chianti-classico-tutte-le-differenze-tra-i-due-vini-toscani/), 18 April 2026

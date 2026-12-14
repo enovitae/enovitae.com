@@ -138,16 +138,16 @@ The rules give some practical pointers. They do not replace the producer: within
 
 ## Sources
 
-- _Disciplinare di produzione della DOCG Franciacorta (last amended DM 7.05.2024, G.U. 114 of 17.05.2024)_ - [_Italian Ministry of Agriculture, Food Sovereignty and Forests (text published by AIS)_](https://aisitalia.it/Disciplinari/Lombardia/DOCG/Franciacorta.pdf), accessed 24 November 2026
+- _Disciplinare di produzione della DOCG Franciacorta (last amended DM 7.05.2024, G.U. 114 of 17.05.2024)_ - [_Italian Ministry of Agriculture, Food Sovereignty and Forests (text published by AIS)_](https://aisitalia.it/Disciplinari/Lombardia/DOCG/Franciacorta.pdf)
 - _L'Appellation d'Origine Contrôlée Champagne (fact sheet)_ - [_Comité Champagne_](https://www.champagne.education/sites/default/files/2026-08/Fiche%20-%20AOC%20Champagne%20FR.pdf), August 2026
-- _Grape varieties_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/a-great-blended-wine/champagne-and-its-grape-varieties), accessed 24 November 2026
-- _Soil_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/the-champagne-terroir/champagne-and-its-soil), accessed 24 November 2026
-- _How Champagne is made_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/how-champagne-is-made), accessed 24 November 2026
-- _Glossary_ - [_Comité Champagne_](https://www.champagne.fr/en/glossary), accessed 24 November 2026
-- _Champagne Demi-sec to Doux_ - [_Comité Champagne_](https://www.champagne.fr/en/champagne-tasting/choosing-your-champagne/demi-sec), accessed 24 November 2026
-- _Economic Observatory: Franciacorta production data_ - [_Consorzio Franciacorta_](https://franciacorta.wine/en/consortium/data/), 2025 data, accessed 24 November 2026
+- _Grape varieties_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/a-great-blended-wine/champagne-and-its-grape-varieties)
+- _Soil_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/the-champagne-terroir/champagne-and-its-soil)
+- _How Champagne is made_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/how-champagne-is-made)
+- _Glossary_ - [_Comité Champagne_](https://www.champagne.fr/en/glossary)
+- _Champagne Demi-sec to Doux_ - [_Comité Champagne_](https://www.champagne.fr/en/champagne-tasting/choosing-your-champagne/demi-sec)
+- _Economic Observatory: Franciacorta production data_ - [_Consorzio Franciacorta_](https://franciacorta.wine/en/consortium/data/), 2025 data
 - _18.9 million bottles sold and a global vision: Franciacorta in 2025_ - [_Consorzio Franciacorta_](https://franciacorta.wine/en/magazine/news/18-9-million-bottles-sold-and-a-global-vision-franciacorta-in-2025/), 3 February 2026
-- _Geology and climate_ - [_Consorzio Franciacorta_](https://franciacorta.wine/en/wine/geology-climate/), accessed 24 November 2026
+- _Geology and climate_ - [_Consorzio Franciacorta_](https://franciacorta.wine/en/wine/geology-climate/)
 - _Les expéditions de champagne chutent de 2 % au niveau mondial_ - [_Vinetur_](https://www.vinetur.com/fr/2026012295281/champagne-shipments-fall-2-globally-as-us-market-defies-downturn-with-1-sales-growth.html), 22 January 2026
 - _"Stop ai nuovi vigneti fino al 2028". La Docg Franciacorta traccia la strada del contenimento_ - [_Gianluca Atzeni, Gambero Rosso_](https://www.gamberorosso.it/notizie/vino/franciacorta-docg-stop-nuovi-vigneti-fino-2028/), 4 June 2026
-- _Franciacorta DOCG_ - [_Italian Wine Central_](https://italianwinecentral.com/denomination/franciacorta-docg/), accessed 24 November 2026
+- _Franciacorta DOCG_ - [_Italian Wine Central_](https://italianwinecentral.com/denomination/franciacorta-docg/)

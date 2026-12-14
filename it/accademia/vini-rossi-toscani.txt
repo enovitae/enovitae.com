@@ -136,26 +136,26 @@ Se invece cerchi nomi di bottiglie, li trovi nella nostra classifica dei 10 migl
 
 ## Fonti
 
-- _I vini DOCG della Toscana_ - _Visit Tuscany (Regione Toscana)_, consultato il 5 novembre 2026
-- _Tipologie - Chianti Classico_ - _Consorzio Vino Chianti Classico_, consultato il 5 novembre 2026
-- _Caratteristiche - Chianti Classico_ - _Consorzio Vino Chianti Classico_, consultato il 5 novembre 2026
-- _Zona di produzione - Chianti Classico_ - _Consorzio Vino Chianti Classico_, consultato il 5 novembre 2026
-- _Identikit Chianti_ - _Consorzio Vino Chianti_, consultato il 5 novembre 2026
-- _Le tipologie di Chianti_ - _Consorzio Vino Chianti_, consultato il 5 novembre 2026
-- _Le terre del vino Chianti_ - _Consorzio Vino Chianti_, consultato il 5 novembre 2026
-- _Disciplinari_ - _Consorzio Vino Chianti_, consultato il 5 novembre 2026
-- _Scopri i vini_ - _Consorzio del Vino Brunello di Montalcino_, consultato il 5 novembre 2026
-- _Benvenuto Brunello 2026_ - _Consorzio del Vino Brunello di Montalcino_, consultato il 5 novembre 2026
-- _Disciplinari_ - _Consorzio Vino Nobile di Montepulciano_, consultato il 5 novembre 2026
-- _Vini_ - _Consorzio per la Tutela dei Vini DOC Bolgheri e DOC Bolgheri Sassicaia_, consultato il 5 novembre 2026
-- _Territorio_ - _Consorzio per la Tutela dei Vini DOC Bolgheri e DOC Bolgheri Sassicaia_, consultato il 5 novembre 2026
-- _La DOCG_ - _Consorzio Tutela Morellino di Scansano_, consultato il 5 novembre 2026
-- _Tipologie_ - _Consorzio Tutela Morellino di Scansano_, consultato il 5 novembre 2026
-- _Clima e geologia_ - _Consorzio Tutela Morellino di Scansano_, consultato il 5 novembre 2026
-- _Disciplinari e Statuto_ - _Consorzio Tutela Vini Montecucco_, consultato il 5 novembre 2026
-- _Denominazione e vini_ - _Consorzio Tutela Vini Montecucco_, consultato il 5 novembre 2026
-- _Il Territorio_ - _Consorzio Tutela Vini Montecucco_, consultato il 5 novembre 2026
-- _La Storia del Consorzio_ - _Consorzio di Tutela dei Vini di Carmignano_, consultato il 5 novembre 2026
-- _Il Territorio_ - _Consorzio di Tutela dei Vini di Carmignano_, consultato il 5 novembre 2026
-- _Tuscan wine (Super Tuscans)_ - _Wikipedia_, consultato il 5 novembre 2026
-- _Montepulciano (grape)_ - _Wikipedia_, consultato il 5 novembre 2026
+- _I vini DOCG della Toscana_ - _Visit Tuscany (Regione Toscana)_
+- _Tipologie - Chianti Classico_ - _Consorzio Vino Chianti Classico_
+- _Caratteristiche - Chianti Classico_ - _Consorzio Vino Chianti Classico_
+- _Zona di produzione - Chianti Classico_ - _Consorzio Vino Chianti Classico_
+- _Identikit Chianti_ - _Consorzio Vino Chianti_
+- _Le tipologie di Chianti_ - _Consorzio Vino Chianti_
+- _Le terre del vino Chianti_ - _Consorzio Vino Chianti_
+- _Disciplinari_ - _Consorzio Vino Chianti_
+- _Scopri i vini_ - _Consorzio del Vino Brunello di Montalcino_
+- _Benvenuto Brunello 2026_ - _Consorzio del Vino Brunello di Montalcino_
+- _Disciplinari_ - _Consorzio Vino Nobile di Montepulciano_
+- _Vini_ - _Consorzio per la Tutela dei Vini DOC Bolgheri e DOC Bolgheri Sassicaia_
+- _Territorio_ - _Consorzio per la Tutela dei Vini DOC Bolgheri e DOC Bolgheri Sassicaia_
+- _La DOCG_ - _Consorzio Tutela Morellino di Scansano_
+- _Tipologie_ - _Consorzio Tutela Morellino di Scansano_
+- _Clima e geologia_ - _Consorzio Tutela Morellino di Scansano_
+- _Disciplinari e Statuto_ - _Consorzio Tutela Vini Montecucco_
+- _Denominazione e vini_ - _Consorzio Tutela Vini Montecucco_
+- _Il Territorio_ - _Consorzio Tutela Vini Montecucco_
+- _La Storia del Consorzio_ - _Consorzio di Tutela dei Vini di Carmignano_
+- _Il Territorio_ - _Consorzio di Tutela dei Vini di Carmignano_
+- _Tuscan wine (Super Tuscans)_ - _Wikipedia_
+- _Montepulciano (grape)_ - _Wikipedia_

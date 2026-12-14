@@ -142,8 +142,8 @@ Prima di qualsiasi giudizio definitivo sul 2026 bisogna aspettare. Con almeno 36
 - _Champagner Jahrgänge: Bewertung 1815 bis heute_ - [_Karl Schnürch, Champagner.com_](https://champagner.com/it/annali), aggiornato il 16 novembre 2026
 - _Champagne Vintage Guide by Essi Avellan_ - [_Nick Baker, The Finest Bubble (valutazioni di Essi Avellan MW)_](https://thefinestbubble.com/news-and-reviews/champagne-vintage-guide/), 28 febbraio 2024
 - _Champagne Vintage Chart & Ratings_ - [_Andrew Jefford, Wine Scholar Guild_](https://www.winescholarguild.com/champagne-vintage-chart), aggiornato il 7 gennaio 2026
-- _Classifica migliori annate Champagne (2026)_ - [_Jean Marco Palmieri, Italy's Finest Wines_](https://www.italysfinestwines.it/migliori-annate-champagne/), consultato il 16 novembre 2026
-- _Champagne Millésimé_ - [_Comité Champagne_](https://www.champagne.fr/fr/deguster-le-champagne/types-de-Champagne/champagne-millesime), consultato il 16 novembre 2026
-- _Labeling_ - [_Union des Maisons de Champagne_](https://maisons-champagne.com/en/appellation/stages-in-winemaking/ready-for-shipment/article/labeling), consultato il 16 novembre 2026
+- _Classifica migliori annate Champagne (2026)_ - [_Jean Marco Palmieri, Italy's Finest Wines_](https://www.italysfinestwines.it/migliori-annate-champagne/)
+- _Champagne Millésimé_ - [_Comité Champagne_](https://www.champagne.fr/fr/deguster-le-champagne/types-de-Champagne/champagne-millesime)
+- _Labeling_ - [_Union des Maisons de Champagne_](https://maisons-champagne.com/en/appellation/stages-in-winemaking/ready-for-shipment/article/labeling)
 - _Per lo Champagne vendemmia molto promettente, tra le annate top del secolo_ - [_L'Adige_](https://www.ladige.it/progetti/per-lo-champagne-vendemmia-molto-promettente-tra-le-annate-top-del-secolo-rx7qoisa), 9 settembre 2026
 - _Champagne region sets 2025 harvest yield at 9,000 kilograms per hectare amid market uncertainty_ - [_Vinetur_](https://www.vinetur.com/en/2025072590016/champagne-region-sets-2025-harvest-yield-at-9000-kilograms-per-hectare-amid-market-uncertainty.html), 25 luglio 2025

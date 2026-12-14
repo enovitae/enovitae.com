@@ -135,20 +135,20 @@ Within each method, style varies a great deal from producer to producer.
 
 ## Sources
 
-- _Produzione_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/prosecco/scoprire/produzione/), accessed 9 December 2026
-- _FAQ: Cos'è il metodo Martinotti? Quando sono comparse le bollicine?_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/), accessed 9 December 2026
+- _Produzione_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/prosecco/scoprire/produzione/)
+- _FAQ: Cos'è il metodo Martinotti? Quando sono comparse le bollicine?_ - [_Consorzio Tutela Prosecco DOC_](https://www.prosecco.wine/)
 - _Metodo Martinotti_ - [_Wikipedia (Italian)_](https://it.wikipedia.org/wiki/Metodo_Martinotti), last edited 15 August 2025
-- _How Champagne is made_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/how-champagne-is-made), accessed 9 December 2026
-- _Bottling and second fermentation_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/bottling-and-second-fermentation), accessed 9 December 2026
-- _Maturation on lees_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/maturation), accessed 9 December 2026
-- _Riddling_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/riddling), accessed 9 December 2026
-- _Disgorgement_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/disgorgement), accessed 9 December 2026
-- _Dosage_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/dosage), accessed 9 December 2026
-- _Disciplinare di produzione della DOCG Franciacorta (last amended by DM 7.05.2024, G.U. 114 of 17.05.2024)_ - [_Italian Ministry of Agriculture (text published by AIS)_](https://aisitalia.it/Disciplinari/Lombardia/DOCG/Franciacorta.pdf), accessed 9 December 2026
-- _Vino Base_ - [_Istituto Trento DOC_](https://www.trentodoc.com/it/il-metodo-classico/base-spumante/), accessed 9 December 2026
-- _Territorio e Denominazione_ - [_Istituto Trento DOC_](https://www.trentodoc.com/it/vini-del-trentino/), accessed 9 December 2026
-- _Il Trentodoc_ - [_Istituto Trento DOC_](https://www.trentodoc.com/it/il-trentodoc/), accessed 9 December 2026
-- _Il disciplinare di produzione_ - [_Consorzio Alta Langa_](https://www.altalangadocg.com/consorzio-alta-langa/disciplinare-produzione/), accessed 9 December 2026
+- _How Champagne is made_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/how-champagne-is-made)
+- _Bottling and second fermentation_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/bottling-and-second-fermentation)
+- _Maturation on lees_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/maturation)
+- _Riddling_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/riddling)
+- _Disgorgement_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/disgorgement)
+- _Dosage_ - [_Comité Champagne_](https://www.champagne.fr/en/about-champagne/how-champagne-is-made/dosage)
+- _Disciplinare di produzione della DOCG Franciacorta (last amended by DM 7.05.2024, G.U. 114 of 17.05.2024)_ - [_Italian Ministry of Agriculture (text published by AIS)_](https://aisitalia.it/Disciplinari/Lombardia/DOCG/Franciacorta.pdf)
+- _Vino Base_ - [_Istituto Trento DOC_](https://www.trentodoc.com/it/il-metodo-classico/base-spumante/)
+- _Territorio e Denominazione_ - [_Istituto Trento DOC_](https://www.trentodoc.com/it/vini-del-trentino/)
+- _Il Trentodoc_ - [_Istituto Trento DOC_](https://www.trentodoc.com/it/il-trentodoc/)
+- _Il disciplinare di produzione_ - [_Consorzio Alta Langa_](https://www.altalangadocg.com/consorzio-alta-langa/disciplinare-produzione/)
 - _Oltrepò Pavese metodo classico_ - [_Wikipedia (Italian)_](https://it.wikipedia.org/wiki/Oltrep%C3%B2_Pavese_metodo_classico), last edited 7 September 2026
 - _Bubbles, the difference between Metodo Classico and Charmat explained in simple terms_ - [_Cristiana Lauro, Il Sole 24 Ore_](https://en.ilsole24ore.com/art/bubbles-difference-classic-method-and-charmat-explained-simple-words-AHsR3fEB), 13 June 2025
 - _Classic or Charmat?_ - [_Daniele Cernilli, DoctorWine_](https://www.doctorwine.wine/firmato-doctorwine/classic-or-charmat/?lang=en), 23 October 2023, updated 26 February 2026

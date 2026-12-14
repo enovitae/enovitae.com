@@ -132,10 +132,10 @@ If your choice is between Piedmont and Tuscany instead, the next comparison is [
 
 ## Sources
 
-- _Disciplinare di produzione DOCG Barolo (consolidated text, last amended D.M. 17.04.2015)_ - [_Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani_](https://www.langhevini.it/wp-content/uploads/2019/05/DOCG-Barolo.pdf), accessed 11 November 2026
-- _Disciplinare di produzione DOCG Barbaresco (consolidated text, last amended D.M. 17.04.2015)_ - [_Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani_](https://www.langhevini.it/wp-content/uploads/2019/05/DOCG-Barbaresco-.pdf), accessed 11 November 2026
-- _Barolo DOCG_ - [_Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani_](https://www.langhevini.it/le-denominazioni-tutelate-dal-consorzio/barolo-docg/), accessed 11 November 2026
-- _Barbaresco DOCG_ - [_Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani_](https://www.langhevini.it/le-denominazioni-tutelate-dal-consorzio/barbaresco-docg/), accessed 11 November 2026
+- _Disciplinare di produzione DOCG Barolo (consolidated text, last amended D.M. 17.04.2015)_ - [_Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani_](https://www.langhevini.it/wp-content/uploads/2019/05/DOCG-Barolo.pdf)
+- _Disciplinare di produzione DOCG Barbaresco (consolidated text, last amended D.M. 17.04.2015)_ - [_Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani_](https://www.langhevini.it/wp-content/uploads/2019/05/DOCG-Barbaresco-.pdf)
+- _Barolo DOCG_ - [_Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani_](https://www.langhevini.it/le-denominazioni-tutelate-dal-consorzio/barolo-docg/)
+- _Barbaresco DOCG_ - [_Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani_](https://www.langhevini.it/le-denominazioni-tutelate-dal-consorzio/barbaresco-docg/)
 - _Il Barolo torna a crescere in bottiglia. E chiude il 2024 con un +3,8%_ - [_Emanuele Scarci, ItaliaOggi_](https://www.italiaoggi.it/settori/agroalimentare/il-barolo-torna-a-crescere-in-bottiglia-e-chiude-il-2024-con-un-3-8-hn189gqj), 29 January 2025
 - _Rush dei vini piemontesi. Più imbottigliamenti nelle sei denominazioni_ - [_Emanuele Scarci, ItaliaOggi_](https://www.italiaoggi.it/settori/agroalimentare/rush-dei-vini-piemontesi-piu-imbottigliamenti-nelle-sei-denominazioni-x45lp5ov), 30 September 2026
 - _Anche nelle Langhe scattano i tagli alla produzione di vino. Barolo e Barbaresco (per ora) restano esclusi_ - [_Gambero Rosso_](https://www.gamberorosso.it/notizie/vino/vendemmia-2026-langhe-tagli-rese-vino/), 2 July 2026

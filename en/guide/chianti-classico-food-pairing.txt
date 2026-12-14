@@ -96,10 +96,10 @@ The full differences between the two denominations are in our comparison of Chia
 ## Sources
 
 - _Disciplinare di produzione della DOCG Chianti Classico (consolidato con modifiche DM 22 giugno 2023)_ - _Italian Ministry of Agriculture, Food Sovereignty and Forests_, 22 June 2023
-- _Tipologie - Chianti Classico_ - _Consorzio Vino Chianti Classico_, accessed 7 December 2026
-- _Chianti classico DOCG_ - _Quattrocalici_, accessed 7 December 2026
-- _Chianti classico riserva DOCG_ - _Quattrocalici_, accessed 7 December 2026
-- _Chianti Classico Gran Selezione DOCG_ - _Quattrocalici_, accessed 7 December 2026
-- _Chianti_ - _Quattrocalici_, accessed 7 December 2026
-- _Chianti: La Degustazione_ - _Quattrocalici_, accessed 7 December 2026
+- _Tipologie - Chianti Classico_ - _Consorzio Vino Chianti Classico_
+- _Chianti classico DOCG_ - _Quattrocalici_
+- _Chianti classico riserva DOCG_ - _Quattrocalici_
+- _Chianti Classico Gran Selezione DOCG_ - _Quattrocalici_
+- _Chianti_ - _Quattrocalici_
+- _Chianti: La Degustazione_ - _Quattrocalici_
 - _Chianti e Chianti Classico: tutte le differenze tra i due vini toscani_ - _Giulia Maria Ciampolini, Cookist_, 18 April 2026
