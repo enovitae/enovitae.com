@@ -69,7 +69,7 @@ The Area Studi Mediobanca survey covers 255 incorporated companies with 2024 rev
 
 In 2025 total sales fell **2.8%** against 2024. Foreign markets (**-3.4%**) did worse than the domestic one (-2.2%) — a reversal of the years when exports offset domestic weakness.
 
-By geography: **-6.3% in the United States** (which accounts for 70% of North America), -2.8% in EU countries (37.2% of the total), while the United Kingdom essentially held (-0.7%).
+By geography: **-6.3% in the United States** (which accounts for 70% of North America), -2.8% in EU countries (37.2% of the total), while the United Kingdom essentially held (-0.7%). ISTAT data for the first nine months of 2026, by country and by region, are in our piece on [Italian wine exports 2026](https://enovitae.com/en/news/italian-wine-exports-2026.md).
 
 ### Margins deteriorating
 

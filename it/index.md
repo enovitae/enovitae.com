@@ -69,6 +69,7 @@ source: Enovitae.com
 
 ## News
 
+- [Export vino italiano 2026: il terzo trimestre salva l'anno, ma non tutto è come sembra](https://enovitae.com/it/notizie/export-vino-italiano-2026.md) — Export vino italiano 2026: 5,56 miliardi nei primi nove mesi (-0,4%). Il terzo trimestre rimbalza: cosa c'è dietro tra Usa, spumanti e regioni. *(2026-12-17)*
 - [Cantine piene e uve pagate meno: perché in Italia c'è troppo vino e cosa cambia per i prezzi](https://enovitae.com/it/notizie/giacenze-vino-prezzi-uve-2026.md) — Giacenze vino nelle cantine italiane: 47,7 milioni di ettolitri (+7,2%), uve e sfuso in calo. Quali vini restano e cosa cambia per chi compra. *(2026-12-03)*
 - [Vino in calo, Metodo Classico +14%: i numeri delle bollicine italiane nel 2026](https://enovitae.com/it/notizie/metodo-classico-vendite-2026-federvini.md) — Vendite Metodo Classico 2026: in GDO +14% in volume e +9,6% in valore mentre il vino cala. I dati Federvini, il confronto col Prosecco e i dazi USA. *(2026-11-26)*
 - [Produzione mondiale di vino 2026: le stime OIV e perché l'Italia resta prima con meno vino](https://enovitae.com/it/notizie/produzione-mondiale-vino-2026-stime-oiv.md) — Produzione mondiale vino 2026: 225 milioni di ettolitri per l'OIV, Italia prima a 41 (-8%). Classifica dei Paesi e cosa cambia per i prezzi. *(2026-11-19)*

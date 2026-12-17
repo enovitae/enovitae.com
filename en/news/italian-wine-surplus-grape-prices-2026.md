@@ -140,7 +140,7 @@ Between the price at origin and what you pay in a shop sit bottling, glass, clos
 
 If there is an effect, it is more likely on basic wines and the cheapest price bands, where the wine itself is a bigger share of the final price and where the ISMEA index is falling fastest. For well-known appellations and aged wines, the price of 2026 grapes will matter only in a few years. Who loses straight away is clear: growers selling grapes and wineries selling bulk wine.
 
-Behind it all are falling consumption and an export market in the United States weighed down by [Trump's tariffs on European wine](https://enovitae.com/en/news/trump-tariff-european-wine.md). The broader picture is in our overview of the [Italian and global wine market](https://enovitae.com/en/academy/italian-wine-market.md). For an example of where unmanaged oversupply can lead, see the [California wine crisis](https://enovitae.com/en/news/california-wine-crisis-2025-oversupply-collapse.md), with vineyards ripped out and grapes left on the vine.
+Behind it all are falling consumption and an export market in the United States weighed down by [Trump's tariffs on European wine](https://enovitae.com/en/news/trump-tariff-european-wine.md); for how much wine is actually leaving Italian cellars for foreign markets, see our analysis of [Italian wine exports in 2026](https://enovitae.com/en/news/italian-wine-exports-2026.md). The broader picture is in our overview of the [Italian and global wine market](https://enovitae.com/en/academy/italian-wine-market.md). For an example of where unmanaged oversupply can lead, see the [California wine crisis](https://enovitae.com/en/news/california-wine-crisis-2025-oversupply-collapse.md), with vineyards ripped out and grapes left on the vine.
 
 ## Sources
 
